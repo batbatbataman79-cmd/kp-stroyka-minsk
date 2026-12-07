@@ -21,6 +21,7 @@ nav a:hover,.text-link:hover{color:#aa4300}
 .hero{display:grid;grid-template-columns:52% 48%;align-items:center;padding-top:28px;padding-bottom:72px;min-height:590px}
 .hero-copy{position:relative;z-index:1}
 .hero-image{width:116%;max-width:none;height:auto;margin-left:-9%;display:block}
+@media(min-width:1051px){.hero-image{width:138%;margin-left:-24%;transform:translateY(-14px)}}
 .metrics{display:flex;gap:32px;margin-bottom:32px}
 .metrics>div{min-width:0}
 .metrics>div+div{border-left:1px solid #d0d0d0;padding-left:32px}
