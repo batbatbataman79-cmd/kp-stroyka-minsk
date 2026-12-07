@@ -70,6 +70,14 @@ section.wrap:not(.hero){margin-bottom:96px}
 .benefits h3{font-size:20px;margin-bottom:16px}
 .benefits p{font-size:15px;color:#444}
 .recommendation-note{margin-top:24px;color:#444;max-width:800px;font-size:15px}
+.concept-preview{display:block;border-radius:16px;background:#23231f}
+.concept-preview img{display:block;width:100%;height:auto;border-radius:16px}
+.concept-note{display:flex;align-items:flex-start;gap:18px;margin:24px 0 10px;padding:24px;background:#fff;border-radius:14px}
+.concept-note>svg{flex-shrink:0;width:25px;height:25px;color:#c65300}
+.concept-note p{font-size:15px;color:#444}
+.concept-note strong{color:#111;font-weight:600}
+.concept-note p+p{margin-top:12px}
+.concept>.text-link{line-height:1.5}
 .accordion{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px;align-items:start}
 details{background:#fff;border-radius:11px}
 summary{list-style:none;padding:18px 22px;display:flex;align-items:center;gap:20px;cursor:pointer;min-height:66px;font-size:16px}
